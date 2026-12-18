@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://YOUR_DOMAIN with the verified production domain before deployment -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR_DOMAIN/</loc><priority>1.0</priority></url>
+  <url><loc>https://YOUR_DOMAIN/about</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance</loc><priority>0.9</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/life-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/health-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/four-wheeler-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/two-wheeler-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/commercial-vehicle-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/personal-accident-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/home-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/travel-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/shop-business-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/labour-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/fire-insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/insurance/other-insurance-solutions</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR_DOMAIN/collaboration</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/reviews</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR_DOMAIN/faq</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR_DOMAIN/policy-servicing</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/claim-assistance</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/contact</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN/privacy-policy</loc><priority>0.3</priority></url>
+  <url><loc>https://YOUR_DOMAIN/terms-and-conditions</loc><priority>0.3</priority></url>
+  <url><loc>https://YOUR_DOMAIN/grievance</loc><priority>0.3</priority></url>
+</urlset>
