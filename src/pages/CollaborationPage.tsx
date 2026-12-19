@@ -52,8 +52,8 @@ const idealForProfiles = [
   'CAs & Tax Consultants',
   'Garage Owners',
   'Car & Two-Wheeler Dealers',
+  'Accounts',
   'Business Owners & Consultants',
-  'Financial & Real Estate Advisors',
 ];
 
 const onboardingSteps = [

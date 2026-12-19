@@ -17,6 +17,7 @@ const idealForProfessions = [
   'CAs',
   'Garage Owners',
   'Car Dealers',
+  'Accounts',
   'Business Owners & Others',
 ];
 
@@ -120,8 +121,8 @@ export const PartnershipBanner: React.FC = () => {
 
               {/* Center: Exact Title & Subtitle from uploaded image */}
               <div className="lg:col-span-6 space-y-2.5 text-center lg:text-left">
-                <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#00CFC1]">
-                  <TrendingUp className="w-3.5 h-3.5" aria-hidden="true" />
+                <p className="inline-flex items-center justify-center lg:justify-start gap-1.5 text-[11px] sm:text-xs font-bold uppercase tracking-[0.11em] sm:tracking-[0.16em] text-[#00CFC1] whitespace-nowrap">
+                  <TrendingUp className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                   <span>Partner With Krishna Insurance</span>
                 </p>
                 <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-white leading-tight">
@@ -160,7 +161,7 @@ export const PartnershipBanner: React.FC = () => {
                 </span>
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-3 gap-y-2.5 pt-1">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:flex lg:flex-wrap lg:items-center lg:justify-between gap-x-4 gap-y-2.5 pt-1">
                 {idealForProfessions.map((profession) => (
                   <div
                     key={profession}
