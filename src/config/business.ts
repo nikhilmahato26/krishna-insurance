@@ -1,6 +1,6 @@
 export const businessConfig = {
   name: 'Krishna Insurance',
-  copyrightYear: 2026,
+  copyrightYear: 2025,
   brandTagline: 'Your Trusted Partner in Insurance Solutions',
   footerSummary: 'Insurance Solutions for Individuals, Families & Businesses.',
   heroEyebrow: 'Your Trusted Partner for',
