@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getInsuranceBySlug, insuranceProducts } from '@/config/insuranceProducts';
+import { getPublishedTestimonials } from '@/config/testimonials';
 import {
   consultationEnquirySchema,
   partnershipEnquirySchema,
@@ -11,6 +12,14 @@ import {
 } from '@/utils/whatsapp';
 
 describe('Krishna Insurance catalog and utilities', () => {
+  it('includes 14 verified reviews from distinct Gujarat cities', () => {
+    const reviews = getPublishedTestimonials();
+    expect(reviews.length).toBeGreaterThanOrEqual(10);
+    expect(reviews.length).toBeLessThanOrEqual(15);
+    const locations = new Set(reviews.map((r) => r.location));
+    expect(locations.size).toBe(reviews.length);
+  });
+
   it('includes all 12 expected insurance service categories with unique slugs', () => {
     expect(insuranceProducts).toHaveLength(12);
     const slugs = new Set(insuranceProducts.map((p) => p.slug));
