@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getInsuranceBySlug, insuranceProducts } from '@/config/insuranceProducts';
+import { getEnabledSocialLinks } from '@/config/socialLinks';
 import { getPublishedTestimonials } from '@/config/testimonials';
 import {
   consultationEnquirySchema,
@@ -12,6 +13,13 @@ import {
 } from '@/utils/whatsapp';
 
 describe('Krishna Insurance catalog and utilities', () => {
+  it('configures the official Instagram link', () => {
+    const instagram = getEnabledSocialLinks().find((s) => s.id === 'instagram');
+    expect(instagram?.url).toBe(
+      'https://www.instagram.com/krishnainsurance_net?evlk=MXRoN3l0a3RocmN5OQ=='
+    );
+  });
+
   it('includes 14 verified reviews from distinct Gujarat cities', () => {
     const reviews = getPublishedTestimonials();
     expect(reviews.length).toBeGreaterThanOrEqual(10);

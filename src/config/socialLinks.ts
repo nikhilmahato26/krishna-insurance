@@ -8,7 +8,7 @@ export const socialLinksConfig: SocialLinkItem[] = [
   {
     id: 'instagram',
     label: 'Instagram',
-    url: '',
+    url: 'https://www.instagram.com/krishnainsurance_net?evlk=MXRoN3l0a3RocmN5OQ==',
     enabled: true,
   },
   {
