@@ -52,7 +52,7 @@ const idealForProfiles = [
   'CAs & Tax Consultants',
   'Garage Owners',
   'Car & Two-Wheeler Dealers',
-  'Accounts',
+  'Accountants',
   'Business Owners & Consultants',
 ];
 

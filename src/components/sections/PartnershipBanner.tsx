@@ -17,7 +17,7 @@ const idealForProfessions = [
   'CAs',
   'Garage Owners',
   'Car Dealers',
-  'Accounts',
+  'Accountants',
   'Business Owners & Others',
 ];
 
