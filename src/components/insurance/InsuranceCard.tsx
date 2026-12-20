@@ -54,7 +54,7 @@ export const InsuranceCard: React.FC<InsuranceCardProps> = ({ plan }) => {
           onClick={() => navigateToConsultation({ insuranceType: plan.name })}
           className="flex-1 inline-flex items-center justify-center rounded-full bg-[#00875F] hover:bg-[#006E4D] text-white font-semibold text-xs sm:text-[13px] px-3.5 py-2.5 shadow-xs transition-colors cursor-pointer"
         >
-          Get Guidance
+          Enquire Now
         </button>
       </div>
     </motion.article>

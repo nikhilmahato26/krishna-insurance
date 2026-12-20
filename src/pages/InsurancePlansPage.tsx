@@ -1,9 +1,7 @@
 import React from 'react';
-import { insuranceProducts } from '@/config/insuranceProducts';
 import { PageHeader } from '@/components/common/PageHeader';
 import { SEO } from '@/components/common/SEO';
-import { SectionHeading } from '@/components/common/SectionHeading';
-import { InsuranceCard } from '@/components/insurance/InsuranceCard';
+import { InsurancePortfolioSection } from '@/components/sections/InsurancePortfolioSection';
 import { PartnershipBanner } from '@/components/sections/PartnershipBanner';
 import { ExpertGuidanceCTA } from '@/components/sections/ExpertGuidanceCTA';
 
@@ -33,24 +31,13 @@ export const InsurancePlansPage: React.FC = () => {
         breadcrumbs={[{ label: 'Insurance Plans' }]}
       />
 
-      <section className="py-12 sm:py-16 bg-[#F5F8FA]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            eyebrow="12 Protection Categories"
-            title="Insurance Solutions Under One Roof"
-            subtitle="Choose any plan category below to view key coverage highlights, who should consider it, and document requirements."
-            decorated
-          />
+      <InsurancePortfolioSection
+        eyebrow="12 Protection Categories"
+        title="Insurance Solutions Under One Roof"
+        subtitle="Choose any plan category below to view key coverage highlights, who should consider it, and document requirements."
+      />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-            {insuranceProducts.map((plan) => (
-              <InsuranceCard key={plan.id} plan={plan} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <ExpertGuidanceCTA />
+      <ExpertGuidanceCTA bgClassName="bg-white" />
       <PartnershipBanner />
     </>
   );

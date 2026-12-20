@@ -10,6 +10,7 @@ interface FAQSectionProps {
   title?: string;
   subtitle?: string;
   eyebrow?: string;
+  bgClassName?: string;
 }
 
 export const FAQSection: React.FC<FAQSectionProps> = ({
@@ -17,6 +18,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({
   title = 'Frequently Asked Questions (FAQ)',
   subtitle = 'Clear answers to common questions about buying insurance, comparing plans, and claim support.',
   eyebrow = 'Have Questions?',
+  bgClassName = 'bg-white',
 }) => {
   const [openId, setOpenId] = useState<string | null>(items[0]?.id ?? null);
 
@@ -27,7 +29,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({
   return (
     <section
       id="faq"
-      className="py-12 sm:py-16 bg-white border-t border-slate-100"
+      className={`py-12 sm:py-16 ${bgClassName} border-t border-slate-100`}
     >
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading

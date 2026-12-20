@@ -3,13 +3,15 @@ import { ChevronRight, ShieldCheck } from 'lucide-react';
 import { WhatsAppIcon } from '@/components/common/WhatsAppIcon';
 import { buildDefaultWhatsAppMessage, buildWhatsAppUrl } from '@/utils/whatsapp';
 
-export const ExpertGuidanceCTA: React.FC = () => {
+export const ExpertGuidanceCTA: React.FC<{ bgClassName?: string }> = ({
+  bgClassName = 'bg-[#F5F8FA]',
+}) => {
   const whatsappUrl = buildWhatsAppUrl(buildDefaultWhatsAppMessage());
 
   return (
     <section
       aria-label="Expert Insurance Guidance CTA"
-      className="py-6 sm:py-10 px-4 sm:px-6 lg:px-8 bg-[#F5F8FA]"
+      className={`py-6 sm:py-10 px-4 sm:px-6 lg:px-8 ${bgClassName}`}
     >
       <div className="max-w-7xl mx-auto">
         <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#001E29] via-[#002B36] to-[#00232E] text-white shadow-elevated px-5 py-6 sm:px-8 sm:py-8">

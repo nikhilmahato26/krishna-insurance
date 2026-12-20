@@ -6,6 +6,7 @@ import { ConsultationForm } from '@/components/forms/ConsultationForm';
 import { InsuranceServicesSection } from '@/components/sections/InsuranceServicesSection';
 import { PartnershipBanner } from '@/components/sections/PartnershipBanner';
 import { WhyChooseUs } from '@/components/sections/WhyChooseUs';
+import { InsurancePortfolioSection } from '@/components/sections/InsurancePortfolioSection';
 import { TestimonialsSection } from '@/components/sections/TestimonialsSection';
 import { FAQSection } from '@/components/sections/FAQSection';
 import { ExpertGuidanceCTA } from '@/components/sections/ExpertGuidanceCTA';
@@ -60,21 +61,24 @@ export const HomePage: React.FC = () => {
       {/* 5. Why Choose Krishna Insurance? */}
       <WhyChooseUs />
 
-      {/* 6. What Our Clients Say */}
+      {/* 6. Detailed Insurance Solutions Cards (Learn More + Enquire Now) */}
+      <InsurancePortfolioSection />
+
+      {/* 7. What Our Clients Say */}
       <section
         aria-label="What Our Clients Say"
-        className="py-10 sm:py-14 px-4 sm:px-6 lg:px-8 bg-[#F5F8FA]/70 border-t border-slate-200/70"
+        className="py-10 sm:py-14 px-4 sm:px-6 lg:px-8 bg-white border-t border-slate-200/70"
       >
         <div className="max-w-3xl mx-auto">
           <TestimonialsSection heading="What Our Clients Say" />
         </div>
       </section>
 
-      {/* 7. Frequently Asked Questions (FAQ) */}
-      <FAQSection />
+      {/* 8. Frequently Asked Questions (FAQ) */}
+      <FAQSection bgClassName="bg-[#F5F8FA]/60" />
 
-      {/* 8. Get the Right Insurance with Expert Guidance CTA */}
-      <ExpertGuidanceCTA />
+      {/* 9. Get the Right Insurance with Expert Guidance CTA */}
+      <ExpertGuidanceCTA bgClassName="bg-white" />
     </>
   );
 };
